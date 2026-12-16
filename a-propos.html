@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Le blog des sports 2</title>
+
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="CSS/global.css" />
+
+    <link rel="stylesheet" href="CSS/responsive.css" />
+  </head>
+  <header>
+  <body>
+    <nav id="navigation" class="activation">
+       <h1><a href="/">Le blog des sports &#8511;</h1></a>
+
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+      </ul>
+   
+      <div id="icons"></div>
+      <div id="idioma">
+        <button onclick="setLanguage('fr')">FR</button>
+        <button onclick="setLanguage('en')">EN</button>
+      </div>
+      </nav>
+    </header>
+
+      <main>
+        <div id="contenu-de-tete">
+        <h2>Brefs propos</h2>
+        <img src="Visuels/mon-logo.webp" alt="Logo de la page" />
+      </div>
+
+      <article class="breves-propos">
+        <h3>Mon quotidien</h3>
+        <p>
+          Passionné de sport, je vise à partager les informations sportives en
+          temp réel ou en différé, dans le but d'informer les internautes sur
+          l'actualité du sport.
+        </p>
+      </article>
+
+      <article class="breves-propos">
+        <h3>Ma mission</h3>
+        <p>
+          Récolter des l'informations sportives via une recherche approfondie et
+          très rigoureuse, pour pouvoir fournir des l'informations vraies et de
+          bonne qualité.
+        </p>
+      </article>
+
+      <article class="breves-propos">
+        <h3>Ma démarche éco-responsable</h3>
+        <p>
+          Dans un souci permanent de respect de l'environnement, j'optimise les
+          ressources (images, vidéos, scripts, serveurs et plus), pour réduire
+          la consommation. Cela passe par la simplification, l'optimisation et
+          la réduction du poids des pages, mais aussi par le passage vers un
+          hébergeur vert fonctionnant à l'énergie renouvelable.
+        </p>
+      </article>
+      <article class="breves-propos">
+        <h3>Contact</h3>
+        <p>
+          Si vous souhaitez échanger à propos de ce que je propose sur mon blog,
+          n'hésitez pas à me contacter.
+        </p>
+      </article>
+      </main>
+
+     <form action="" method="post" id="formulaireDeContact">
+       <div id="choix-civilite">
+        <label><input type="radio" name="civilite" id="">Mlle.</label>
+        <label><input type="radio" name="civilite" id="">Mme.</label>
+        <label><input type="radio" name="civilite" id="">M.</label>
+       </div>
+
+       <div id="identite">
+        <label for="nom">Nom</label>
+        <input id="nom"  name="nom" type="text" placeholder="Entrez votre Nom">
+
+        <label for="prenom">Prénom</label>
+        <input  id="prenom" name="prenom" type="text" placeholder="Entrez votre Prénom">
+
+        <label for="email">Adresse e-mail :</label> 
+        <input type="email" id="email" name="email" placeholder="Entrez votre e-mail">
+       </div>
+
+       <div id="zone-texte">
+        <label for="message" id="mess">Votre message </label>
+         <textarea id="message" name="message" rows="15" cols="40" placeholder="Écrivez ici..."></textarea>
+       </div>
+
+       <div id="envoyer-fichier">
+        <input type="file" name="fichier">
+       </div>
+
+       <div id="news-letter">
+        <p>Souhaitez-vous recevoir la newslatter ? </p>
+        <label><input type="radio" name="choix" value="oui">Oui</label>
+        <label><input type="radio" name="choix"value="non" checked> Non</label>
+       </div>
+        
+       <div id="erase-send">
+        <input type="submit" value="Envoyer">
+        <input type="reset" value="Effacer">
+      </div>
+    </form>
+
+    <p id="erreur"></p>
+
+    <div id="pied-de-page-a-propos">
+    <footer>
+      <p>&copy; 2026 Actualité-sports. Tous droits réservés.</p>
+    </footer>
+    </div>
+
+      <script src="JS/index.js"></script>
+    </body>
+  </html>

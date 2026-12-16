@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Le blog des sports 2</title>
+
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="CSS/global.css" />
+
+    <link rel="stylesheet" href="CSS/responsive.css" />
+  </head>
+  <body>
+
+ 
+   <header>
+    <nav id="navigation" class="activation">
+       <h1><a href="/">Le blog des sports &#8511;</h1></a>
+
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+      </ul>
+
+      <div id="icons"></div>
+      <div id="idioma">
+        <button onclick="setLanguage('fr')">FR</button>
+        <button onclick="setLanguage('en')">EN</button>
+      </div>
+      </nav>
+
+      <nav id="sub-menu" aria-label="Articles par sport">
+       
+  <label for="filtre-sport">Sélectionner :</label>
+  <select id="filtre-sport">
+    <option value="tous">Tous</option>
+    <option value="football">Football</option>
+    <option value="basketball">Basketball</option>
+    <option value="article-tennis-de-table">Tennis de table</option>
+    <option value="article-tennis-de-court">Tennis de court</option>
+  </select>
+
+
+      <main>
+        <div id="contenu-de-tete">
+        <h2>Les articles du jour</h2>
+        <img src="Visuels/mon-logo.webp" alt="Logo de la page" />
+      </div>
+
+      
+
+      <section class="conteneur-articles">
+        <article id="article-4" class="fiche-articles" data-categorie="basketball">
+        
+          
+          <img src="Visuels/image0.webp" alt="image basketball" />
+          <h3>Une championne française</h3>
+          <p>
+            Gabby Williams est devenue la nouvelle championne et MVP de la WNBA.
+          </p>
+          <p>Temps de lecture, 2 min.</p>
+          <a href="article-basket.html">Lire l'article complet</a>
+         </article>
+        
+
+          <div class="carte-article" data-categorie="football">
+           <article id="article-01" class="fiche-articles" data-categorie="football">
+          <img src="Visuels/image1.webp" alt="image de Bernard Arnault" />
+          <h3>
+            Antoine Arnault reprend la succession de Pierre Ferracci à la
+            présidence du PFC.
+          </h3>
+          <p>
+            Avec un très bon début de saison, le Paris Football Club change de
+            président.
+          </p>
+          <p>Temps de lecture, 5 min.</p>
+          <a href="article-foot.html" target="_blank">Lire l'article complet</a>
+        </article>
+        
+
+        <button id="toggle-bouton" type="button" data-categorie="football" aria-expanded="true">
+        Masquer l'article/
+        Afficher l'article
+        </button>
+          </div>
+
+          <article id="article2" class="fiche-articles" data-categorie="article-tennis-de-court">
+         
+          <img src="Visuels/image2.webp" alt="image tennis" />
+          <h3>
+            Arthur Fils donne des nouvelles rassurantes sur sa blessure après
+            son élimination au Masters de Paris.
+          </h3>
+          <p>
+            Le numéro 1 français, a tenu à rassurer sur son état physique, après
+            une nouvelle rencontre difficile face à Taylor Fritz.
+          </p>
+          <p>Temps de lecture, 3 min.</p>
+          <a href="article-tennis-de-court.html" target="_blank">Lire l'article complet</a>
+        </article>
+          </article>
+
+          <article id="article3" class="fiche-articles" data-categorie="article-tennis-de-table">
+         
+          <img src="Visuels/image3.webp" alt="image tennis de table" />
+          <h3>Les frères Lebrun sont une nouvelle fois au rendez-vous.</h3>
+          <p>
+            Alexis et Félix Lebrun confirment une nouvelle fois leur domination
+            sur la scène européenne de tennis de table.
+          </p>
+          <p>Temps de lecture, 3 min.</p>
+          <a href="article-tennis-de-table.html" target="_blank">Lire l'article complet</a>
+        </article>
+          </article>
+        
+    </section>
+
+    </main>
+
+  <div id="pied-de-page-articles">
+  <footer>
+      <p>&copy; 2026 Actualité-sports. Tous droits réservés.</p>
+  </footer>
+  </div>
+
+    <script src="JS/index.js"></script>   
+   </body>
+</html>

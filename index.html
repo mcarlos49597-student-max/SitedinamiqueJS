@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr">
+  
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Le blog des sports 2</title>
+
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="CSS/global.css" />
+
+    <link rel="stylesheet" href="CSS/responsive.css" />
+  </head>
+  <body>
+    <header>
+      <nav id="navigation">
+        <h1 id="mon-blog"><a href="/">Le blog des sports &#8511;</a></h1>
+
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+        </ul>
+
+        
+
+        <div id="icons"></div>
+        <div id="idioma">
+          <button onclick="setLanguage('fr.')">FR</button>
+          <button onclick="setLanguage('en.')">EN</button>
+        </div>
+      </nav>
+    </header>
+
+    <p id="style-text">Vous aimez le sport? Saisissez votre nom.</p>
+
+  <div>   
+  <form id="btnWelcome">
+  <label for="nom">Nom</label>
+  <input type="text" id="nom" placeholder="Entrez votre nom">
+  <button type="submit">Envoyer</button>
+  </form>
+
+  <p id="message"></p>
+  
+  </div>
+    <main>
+      <div id="contenu-de-tete">
+        <h2>L'actualité du sport en continu.</h2>
+        <img src="Visuels/mon-logo.webp" alt="Logo de la page" />
+      </div>
+
+      <section class="conteneur-articles">
+        <article class="fiche-articles">
+          <img
+            src="Visuels/rugby.webp"
+            alt="Équipe de France de rugby célébrant sa victoire"
+          />
+          <h3>
+            "L'une des plus grandes victoires de son histoire" : la presse
+            étrangère à genoux devant Dupont, Galthié et les Bleus.
+          </h3>
+          <p>
+            Le XV de France fait l'unanimité chez les médias étrangers, éblouis
+            après la victoire arrachée face aux Springboks (21-19). Même en
+            Afrique du Sud, on s'incline devant les Bleus.
+          </p>
+        </article>
+
+        <article class="fiche-articles">
+          <img src="Visuels/wemby.webp" alt="Victor Wembanyama en action" />
+          <h3>NBA : Wemby enchaîne avec les Spurs, les Sixers tombent.</h3>
+          <p>
+            Après le record, Wembanyama déroule ! Le champion des Spurs a
+            inscrit vendredi, 30 points en 26 minutes pour s'imposer à
+            Sacramento, quand les Cavaliers ont gâché le retour de LeBron James
+            à Cleveland.
+          </p>
+        </article>
+
+        <article class="fiche-articles">
+          <img
+            src="Visuels/victoire.webp"
+            alt="Victoire de l'équipe anglaise"
+          />
+          <h3>
+            Ligue des nations : A dix, l'Angleterre met fin à la folle série de
+            43 matchs sans défaite de l'invincible Espagne.
+          </h3>
+          <p>
+            Les derniers champions d'Europe et du monde se sont inclinés contre
+            l'Angleterre (2-3), dimanche soir à Madrid, lors de l'ultime journée
+            de la Ligue des nations. Une grande première depuis mars 2024.
+          </p>
+        </article>
+
+        <article class="fiche-articles">
+          <img
+            src="Visuels/tennis.webp"
+            alt="Carlos Alcaraz après sa victoire."
+          />
+          <h3>
+            Carlos Alcaraz en démonstration face à Frances Tiafoe pour son
+            entrée en lice aux Finales ATP de Turin.
+          </h3>
+          <p>
+            Pour son premier match aux Finales ATP de Turin, Carlos Alcaraz n'a
+            laissé aucune chance à Frances Tiafoe ce lundi après-midi, avec une
+            victoire sans appel en 1h09 (6-2, 6-2). L'Espagnol, qui vise un
+            premier titre dans ce tournoi des maîtres, a fait forte impression
+            et confirme son statut de favori.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <div id="pied-de-page"></div>
+    <footer>
+      <p>&copy; 2026 Actualité-sports. Tous droits réservés.</p>
+    </footer>
+    </div>
+
+
+    <!-- Declaration de Javascript-->
+    <script src="JS/index.js"></script>
+  </body>
+</html>
