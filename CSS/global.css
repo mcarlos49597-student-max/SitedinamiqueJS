@@ -63,11 +63,13 @@ p {
   display: flex;
   align-items: center;
   flex-direction: column;
-  padding: 0 auto;
+  padding: 0;
   margin: 10px auto;
 }
 #contenu-de-tete img {
   border-radius: 100px;
+  max-width: 100%;
+  height: auto;
 }
 
 #contenu-de-tete h2 {
@@ -87,7 +89,6 @@ label {
 
 footer p {
   color: white;
-  flex-direction: column;
   text-align: center;
   background-color: black;
   margin-bottom: 10px;
@@ -114,6 +115,7 @@ textarea {
   border-radius: 2px;
   padding: 10px;
   box-sizing: border-box;
+  max-width: 100%;
 }
 
 .carte-article {
@@ -137,8 +139,4 @@ textarea {
   padding: 10px 16px;
   margin-top: 12px;
   cursor: pointer;
-}
-
-.masque {
-  display: none;
 }

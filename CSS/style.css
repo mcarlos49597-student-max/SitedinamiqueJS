@@ -10,6 +10,7 @@
   padding: 16px 32px;
   margin: 5px auto;
   width: 250px;
+  box-sizing: border-box;
 }
 
 .breves-propos {
@@ -24,7 +25,6 @@
 
 .breves-propos h3 {
   margin-top: 20px;
-  gap: 10px;
 }
 
 .conteneur-article {
@@ -41,6 +41,7 @@
   padding: 0 32px;
   margin: 0 0 16px 0;
   line-height: 1.6;
+  box-sizing: border-box;
 }
 
 .place-article h4 {
@@ -50,6 +51,8 @@
 
 .place-article img {
   margin-top: 80px;
+  max-width: 100%;
+  height: auto;
 }
 
 #pied-de-page {
@@ -69,17 +72,26 @@
 #identite {
   display: flex;
   justify-content: center;
-  margin: 10px auto;
+  margin: 50px auto 10px auto;
   padding: 10px 50px;
   gap: 10px;
-  margin-top: 50px;
+  box-sizing: border-box;
 }
 
 #zone-texte {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
   margin: 20px auto;
   padding: 20px;
+  gap: 8px;
+  box-sizing: border-box;
+}
+
+#zone-texte textarea {
+  width: 100%;
+  max-width: 500px;
+  min-height: 160px;
 }
 
 #envoyer-fichier,
@@ -93,7 +105,6 @@
   display: flex;
   justify-content: center;
   gap: 10px;
-  border-radius: 0%;
 }
 
 #btnWelcome {
@@ -107,7 +118,6 @@
   margin: 10px auto;
   padding: 5px;
   gap: 6px;
-  border-radius: 0;
 }
 
 #message {
@@ -129,7 +139,6 @@
     "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
   font-weight: bolder;
   background-color: chocolate;
-  justify-content: center;
   text-align: center;
 }
 
@@ -142,8 +151,10 @@
 }
 
 #mess {
-  margin-left: 890px;
-  margin-right: -1000px;
+  max-width: 100%;
+  margin: 10px auto;
+  text-align: center;
+  box-sizing: border-box;
 }
 
 #erreur {
@@ -154,6 +165,6 @@
   background-color: #fdecea;
   color: #b71c1c;
   border-left: 4px solid #d32f2f;
-  font-size: 3rem;
+  font-size: 1rem;
   font-weight: 500;
 }

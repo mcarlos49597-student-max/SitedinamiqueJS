@@ -1,9 +1,65 @@
-/*Responsive designe*/
+/* Tablette et écrans moyens */
+@media (max-width: 1024px) {
+  nav ul {
+    width: 75%;
+  }
+
+  .conteneur-articles {
+    gap: 16px;
+    padding: 12px;
+  }
+}
+
+/* Mobile (dont iPhone 11 en 414px) */
 @media (max-width: 650px) {
+  #icons {
+    display: block;
+  }
+
+  #icons::before {
+    content: "\2630";
+  }
+
+  .activation #icons::before {
+    content: "\2715";
+  }
+
+  nav > ul {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 12px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: burlywood;
+    text-align: center;
+    z-index: 1000;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+  }
+
+  nav.activation > ul,
+  .activation nav > ul {
+    transform: translateX(0);
+  }
+
+  nav li {
+    width: 100%;
+    padding: 8px 0;
+  }
+
+  nav li:hover {
+    background: rgb(190, 172, 148);
+  }
+
   .conteneur-articles,
   #choix-civilite,
   #identite,
-  #zone-text,
+  #zone-texte,
   #envoyer-fichier,
   #news-letter,
   #erase-send {
@@ -14,39 +70,17 @@
   }
 
   .fiche-articles {
-    width: 100%;
+    max-width: 100%;
     max-width: 360px;
     padding: 16px;
     box-sizing: border-box;
   }
 
-  #icons {
-    display: block;
+  .place-article p {
+    padding: 0 8px;
   }
-  #icons:before {
-    content: "\2630";
-  }
-  .activation #icons:before {
-    content: "\2715";
-  }
-  nav > ul {
-    position: fixed;
-    left: -100%;
-    top: 60px;
-    display: flex;
-    flex-direction: column;
-    background: burlywood;
-    width: 100%;
-    text-align: center;
-    transition: 0.25s;
-  }
-  nav li {
-    padding: 3px 0;
-  }
-  nav li:hover {
-    background: rgb(190, 172, 148);
-  }
-  nav.activation ul {
-    left: 0;
+
+  .place-article img {
+    margin-top: 24px;
   }
 }
