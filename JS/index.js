@@ -67,20 +67,26 @@ const articles = Array.from(
   document.querySelectorAll("article[data-categorie]"),
 );
 
-if (selectionSport && articles.length > 0) {
+const carteFootball = document.querySelector(".carte-article");
+
+if (selectionSport) {
   selectionSport.addEventListener("change", () => {
     const choixDeCategorie = selectionSport.value;
 
-    const articlesFiltres =
-      choixDeCategorie === "tous"
-        ? articles
-        : articles.filter(
-            (article) => article.dataset.categorie === choixDeCategorie,
-          );
-
     articles.forEach((article) => {
-      const doitAfficher = articlesFiltres.includes(article);
+      const doitAfficher =
+        choixDeCategorie === "tous" ||
+        article.dataset.categorie === choixDeCategorie;
+
       article.classList.toggle("masque", !doitAfficher);
     });
+
+    /*Afficher ou masquer un article atravers un bouton*/
+    if (carteFootball) {
+      carteFootball.classList.toggle(
+        "masque",
+        choixDeCategorie !== "tous" && choixDeCategorie !== "football",
+      );
+    }
   });
 }
